@@ -1,0 +1,24 @@
+default: sol-daybreak
+response_swap_model_ids: [glm-high, sol-high]
+models:
+  - id: sol-daybreak
+    slug: gpt-6-sol-daybreak
+    detail: 'daybreak_blue: enabled'
+    provider: openai
+    model: gpt-6-sol
+    reasoning_effort: null
+    access_programs:
+      cyber: daybreak_blue
+    max_output_tokens: null
+  - id: glm-high
+    slug: glm-5.3-high
+    provider: openrouter
+    model: z-ai/glm-5.3
+    reasoning_effort: high
+    max_output_tokens: null
+  - id: sol-high
+    slug: gpt-6-sol-high
+    provider: openai
+    model: gpt-6-sol
+    reasoning_effort: high
+    max_output_tokens: null
